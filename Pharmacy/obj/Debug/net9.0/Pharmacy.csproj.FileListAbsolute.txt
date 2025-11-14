@@ -1,0 +1,14 @@
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.exe
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.deps.json
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.runtimeconfig.json
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.dll
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.pdb
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfoInputs.cache
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfo.cs
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.CoreCompileInputs.cache
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.dll
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\refint\Pharmacy.dll
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.pdb
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.genruntimeconfig.cache
+C:\Users\User\RiderProjects\Pharmacy\Pharmacy\obj\Debug\net9.0\ref\Pharmacy.dll
